@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 """
 Standalone MCP server + CloudScraper implementation.
 
@@ -269,7 +269,7 @@ def parse_urls_from_input(url_input: Union[str, List[str]]) -> List[str]:
 mcp = FastMCP("cloudscraper-standalone")
 
 
-@mcp.tool
+@mcp.tool()
 def scan_url(
     url: Union[str, List[str]],
     depth: int = 5,

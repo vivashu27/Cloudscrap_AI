@@ -8,7 +8,7 @@ Spaces and Google Cloud Storage.
 
 ```sh
 pip install -r requirements.txt
-python mcp_cloudscraper_server.py   # serves MCP over stdio
+python3 mcp_cloudscraper_server.py   # serves MCP over stdio
 ```
 
 Register it with an MCP client by pointing the client at that command.
@@ -35,7 +35,7 @@ module-level constants in `mcp_cloudscraper_server.py`.
 ## Tests
 
 ```sh
-python test_mcp_cloudscraper_server.py   # or: pytest
+python3 test_mcp_cloudscraper_server.py   # or: pytest
 ```
 
 No network access required.
